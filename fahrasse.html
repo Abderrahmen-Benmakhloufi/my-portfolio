@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fahrasse - Project Details | Fostoq Dev</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="project-page">
+    
+    <!-- Navigation -->
+    <nav class="navbar scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Fostoq <span>Dev</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fas fa-arrow-left"></i> <span data-i18n="nav_back">Back to Portfolio</span></a></li>
+                
+                <!-- Language Switcher -->
+                <li class="lang-switcher">
+                    <button id="lang-btn" class="lang-btn">
+                        <i class="fas fa-globe"></i> <span id="lang-text">عربي</span>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Project Hero Section -->
+    <section class="project-hero section-padding" style="margin-top: 80px;">
+        <div class="container">
+            <div class="project-header">
+                <img src="fahrasse/logo.jpg" alt="Fahrasse Logo" class="project-logo">
+                <div class="project-title-area">
+                    <h1>Fahrasse - <span class="highlight" style="font-family: 'Cairo', sans-serif;">فهرس</span></h1>
+                    <div class="project-tags">
+                        <span dir="ltr">Flutter</span>
+                        <span dir="ltr">Dart</span>
+                        <span dir="ltr">Firebase</span>
+                        <span dir="ltr">Google Maps API</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Intro & Video Section -->
+    <section class="project-media section-padding" style="padding-top: 0;">
+        <div class="container">
+            <div class="video-container" style="max-width: 400px; margin: 0 auto 2rem auto; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-glow); border: 1px solid var(--glass-border);">
+                <video autoplay loop muted playsinline style="width: 100%; display: block;">
+                    <source src="fahrasse/انيميشن البداية .mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <a href="https://drive.google.com/file/d/1CRwvHch8sBkxsa4PkE6hy-XE3yT1tb7b/view?usp=drivesdk" target="_blank" class="btn primary-btn" style="font-family: 'Cairo', sans-serif; font-size: 1.1rem; padding: 1rem 2.5rem;">
+                    <i class="fas fa-play-circle" style="margin-right: 8px;"></i> <span data-i18n="video_btn">App Explanation Video</span>
+                </a>
+            </div>
+            
+            <div class="project-description" style="font-family: 'Cairo', sans-serif; font-size: 1.2rem; line-height: 2; max-width: 900px; margin: 0 auto; background: var(--surface-color); padding: 3rem; border-radius: 20px; border: 1px solid var(--glass-border);">
+                <p style="margin-bottom: 1.5rem;" data-i18n="fahrasse_p1">Fahrasse is a digital platform connecting readers and local libraries in Algeria. It allows searching for books, discovering nearby libraries that sell them, calculating distances in kilometers, and displaying them on an interactive map.</p>
+                <p style="margin-bottom: 1.5rem;" data-i18n="fahrasse_p2">It features a 'Requested Books Market' allowing any user (even guests) to request unavailable books. The app displays these requests to library owners sorted by geographical proximity (in the same municipality or state with distinctive badges), with the ability to call the requester directly or contact them via WhatsApp to provide the book.</p>
+                <p data-i18n="fahrasse_p3">The application is built with advanced technologies to protect privacy, ensure fast performance, and save battery life when handling thousands of books and libraries.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Screenshots Section -->
+    <section class="project-screenshots section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="screenshots_title">App <span class="highlight">Screenshots</span></h2>
+                <p data-i18n="screenshots_subtitle">A look inside the Fahrasse application</p>
+            </div>
+            
+            <div class="screenshots-grid">
+                
+                <div class="screenshot-card">
+                    <h4 class="screenshot-title" data-i18n="ss1_title">Smart Interactive Map</h4>
+                    <p class="screenshot-desc" data-i18n="ss1_desc">A modern and seamless interface allowing the user to precisely locate surrounding libraries and instantly calculate distances, solving the hassle of random searching and saving time.</p>
+                    <div class="img-wrapper">
+                        <img src="fahrasse/صفحة الخريطة.jpg" alt="Smart Interactive Map">
+                    </div>
+                </div>
+
+                <div class="screenshot-card">
+                    <h4 class="screenshot-title" data-i18n="ss2_title">Comprehensive Libraries Guide</h4>
+                    <p class="screenshot-desc" data-i18n="ss2_desc">An elegant and organized design accurately displaying available local libraries, easily connecting the reader to the nearest selling points and boosting library owners' sales.</p>
+                    <div class="img-wrapper">
+                        <img src="fahrasse/صفحة المكتبات.jpg" alt="Comprehensive Libraries Guide">
+                    </div>
+                </div>
+
+                <div class="screenshot-card">
+                    <h4 class="screenshot-title" data-i18n="ss3_title">Modern Book Browsing Experience</h4>
+                    <p class="screenshot-desc" data-i18n="ss3_desc">An attractive interface for displaying available books with precise details and clear images, designed to provide superior visual comfort and facilitate the book discovery and purchasing decision.</p>
+                    <div class="img-wrapper">
+                        <img src="fahrasse/صفحة الكتب.jpg" alt="Modern Book Browsing Experience">
+                    </div>
+                </div>
+
+                <div class="screenshot-card">
+                    <h4 class="screenshot-title" data-i18n="ss4_title">Advanced Details Interface</h4>
+                    <p class="screenshot-desc" data-i18n="ss4_desc">A practical and flexible design highlighting essential book information with a modern touch, making access to reviews, summaries, and availability details incredibly simple.</p>
+                    <div class="img-wrapper">
+                        <img src="fahrasse/ايضا صفحة الكتب.jpg" alt="Advanced Details Interface">
+                    </div>
+                </div>
+
+                <div class="screenshot-card">
+                    <h4 class="screenshot-title" data-i18n="ss5_title">Fast and Practical Side Drawer</h4>
+                    <p class="screenshot-desc" data-i18n="ss5_desc">A smooth design providing instant access to all app sections and the 'Requested Books Market' feature with a single touch, enhancing daily usage efficiency.</p>
+                    <div class="img-wrapper">
+                        <img src="fahrasse/side drawer.jpg" alt="Fast and Practical Side Drawer">
+                    </div>
+                </div>
+
+                <div class="screenshot-card">
+                    <h4 class="screenshot-title" data-i18n="ss6_title">Integrated Personal Dashboard</h4>
+                    <p class="screenshot-desc" data-i18n="ss6_desc">A private and comfortable space allowing users to manage their requests and preferences with simplified steps and complete privacy, built to the highest UI/UX quality standards.</p>
+                    <div class="img-wrapper">
+                        <img src="fahrasse/صفحة الملف الشخصي.jpg" alt="Integrated Personal Dashboard">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Fostoq <span>Dev</span></div>
+                <div class="footer-social">
+                    <a href="https://github.com/Abderrahmen-Benmakhloufi" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                    <a href="mailto:fostoq.dev@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Fostoq Dev. <span data-i18n="footer_rights">All rights reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Translations & Custom JS -->
+    <script src="js/translations.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

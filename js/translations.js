@@ -1,0 +1,262 @@
+const translations = {
+    en: {
+        // Navbar
+        nav_home: "Home",
+        nav_projects: "Projects",
+        nav_about: "About",
+        nav_skills: "Skills",
+        nav_experience: "Experience",
+        nav_contact: "Contact",
+        nav_back: "Back to Portfolio",
+
+        // Hero Section
+        hero_greeting: "Hello, I'm",
+        hero_name: "Abderrahmen Benmakhloufi",
+        hero_role: "App Developer & AI Enthusiast",
+        hero_summary: "I am an app developer (iOS, Android, Web) and highly skilled in integrating AI into my projects. I build powerful, scalable, and beautiful solutions using Flutter and Dart.",
+        hero_btn_work: "View My Work",
+        hero_btn_contact: "Contact Me",
+
+        // Projects Section
+        projects_title: "Featured <span class='highlight'>Projects</span>",
+        projects_subtitle: "Some of my recent work",
+        fahrasse_desc: "An application focused on helping library owners sell their books and readers find their favorite books.",
+        view_details: "View Details",
+        more_projects: "More Projects Coming Soon",
+        more_projects_desc: "I will be updating this section with more of my work shortly.",
+
+        // About Section
+        about_title: "About <span class='highlight'>Me</span>",
+        about_p1: "I am passionate about technology, education, and building impactful solutions that make a difference.",
+        about_p2: "With a strong foundation in both science and development, I strive to create applications that are not only functional but also provide an exceptional user experience.",
+        trait_learning: "Always Learning",
+        trait_solver: "Problem Solver",
+        trait_team: "Team Player",
+        trait_goal: "Goal Oriented",
+
+        // Skills Section
+        skills_title: "My <span class='highlight'>Skills</span>",
+        skills_programming: "Programming",
+        skills_languages: "Languages",
+        lang_ar: "Arabic (Native)",
+        lang_en: "English (Fluent)",
+        lang_fr: "French (Intermediate)",
+        skills_soft: "Soft Skills",
+        soft_comm: "Communication",
+        soft_team: "Teamwork",
+        soft_prob: "Problem-solving",
+        soft_lead: "Leadership",
+
+        // Experience & Education Section
+        exp_edu_title: "Experience & <span class='highlight'>Education</span>",
+        exp_title: "Work Experience",
+        exp_role: "Founder & App Developer",
+        exp_company: "Fostoq Dev",
+        exp_present: "Present",
+        exp_desc1: "Started my company for developing apps. My very first project is 'Fahrasse - فهرس', an app focused on helping library owners sell their books and readers find their favorite books.",
+        exp_desc2: "Created more than 6 apps across different domains and platforms.",
+        edu_title: "Education",
+        edu_degree1: "3rd Year Physics Student",
+        edu_school1: "Higher Normal School (ENS)",
+        edu_current: "Current",
+        edu_desc1: "Third-year student specializing in Physics.",
+        edu_degree2: "High School Diploma (Baccalaureate)",
+        edu_school2: "Honors > 16",
+        edu_desc2: "Achieved three Baccalaureate degrees, all with high honors.",
+
+        // Contact Section
+        contact_title: "Get In <span class='highlight'>Touch</span>",
+        contact_company: "Company Email",
+        contact_personal: "Personal Email",
+        contact_phone: "Phone Number",
+        contact_location: "Location",
+        contact_country: "Algeria",
+
+        // Footer
+        footer_rights: "All rights reserved.",
+
+        // Fahrasse Project Page
+        video_btn: "App Explanation Video",
+        fahrasse_p1: "Fahrasse is a digital platform connecting readers and local libraries in Algeria. It allows searching for books, discovering nearby libraries that sell them, calculating distances in kilometers, and displaying them on an interactive map.",
+        fahrasse_p2: "It features a 'Requested Books Market' allowing any user (even guests) to request unavailable books. The app displays these requests to library owners sorted by geographical proximity (in the same municipality or state with distinctive badges), with the ability to call the requester directly or contact them via WhatsApp to provide the book.",
+        fahrasse_p3: "The application is built with advanced technologies to protect privacy, ensure fast performance, and save battery life when handling thousands of books and libraries.",
+        screenshots_title: "App <span class='highlight'>Screenshots</span>",
+        screenshots_subtitle: "A look inside the Fahrasse application",
+        
+        ss1_title: "Smart Interactive Map",
+        ss1_desc: "A modern and seamless interface allowing the user to precisely locate surrounding libraries and instantly calculate distances, solving the hassle of random searching and saving time.",
+        ss2_title: "Comprehensive Libraries Guide",
+        ss2_desc: "An elegant and organized design accurately displaying available local libraries, easily connecting the reader to the nearest selling points and boosting library owners' sales.",
+        ss3_title: "Modern Book Browsing Experience",
+        ss3_desc: "An attractive interface for displaying available books with precise details and clear images, designed to provide superior visual comfort and facilitate the book discovery and purchasing decision.",
+        ss4_title: "Advanced Details Interface",
+        ss4_desc: "A practical and flexible design highlighting essential book information with a modern touch, making access to reviews, summaries, and availability details incredibly simple.",
+        ss5_title: "Fast and Practical Side Drawer",
+        ss5_desc: "A smooth design providing instant access to all app sections and the 'Requested Books Market' feature with a single touch, enhancing daily usage efficiency.",
+        ss6_title: "Integrated Personal Dashboard",
+        ss6_desc: "A private and comfortable space allowing users to manage their requests and preferences with simplified steps and complete privacy, built to the highest UI/UX quality standards.",
+
+        // Enfa3ni Project
+        enfa3ni_desc: "An interactive e-learning platform dedicated to Algerian Baccalaureate students, featuring comprehensive courses, expert teachers, and secure local payment gateways.",
+        enfa3ni_p1: "Enfa3ni is a comprehensive educational platform designed specifically to help Algerian students excel in their Baccalaureate exams. It provides high-quality video lessons, study materials, and interactive quizzes.",
+        enfa3ni_p2: "The platform features a secure student dashboard for tracking progress, an advanced admin panel for managing content, and a seamless authentication system built with Supabase for maximum security and performance.",
+        enfa3ni_p3: "To ensure accessibility for all Algerian students, the platform integrates local payment methods including CCP (Algerian Postal Service) and BaridiMob, streamlining the subscription process.",
+        live_link: "Visit Website",
+        enfa3ni_ss1_title: "Main Landing Page",
+        enfa3ni_ss1_desc: "An attractive and professional homepage that introduces the platform's features, available subjects, and expert teachers.",
+        enfa3ni_ss2_title: "Student Dashboard",
+        enfa3ni_ss2_desc: "A personalized space where students can track their progress, access enrolled courses, and manage their profile.",
+        enfa3ni_ss3_title: "Authentication System",
+        enfa3ni_ss3_desc: "A secure and seamless login and registration process powered by Supabase.",
+        enfa3ni_ss4_title: "Teachers & Subjects",
+        enfa3ni_ss4_desc: "Clear display of available subjects and expert teachers to help students choose the right courses.",
+        enfa3ni_ss5_title: "Admin Control Panel",
+        enfa3ni_ss5_desc: "A comprehensive dashboard for administrators to manage users, courses, and payment verifications.",
+
+        // Bac_up Project
+        bac_up_desc: "A comprehensive educational companion designed to empower Algerian Baccalaureate students to achieve academic excellence.",
+        bac_up_p1: "BAC UP is a comprehensive educational companion designed to empower Algerian Baccalaureate students to achieve academic excellence. Built with Flutter and powered by a robust Appwrite backend, the app offers a seamless, gamified, and interactive studying experience.",
+        bac_up_f1_title: "Smart Progress Tracking",
+        bac_up_f1_desc: "A dynamic system for students to track their progress across different subjects and monitor their weekly scores.",
+        bac_up_f2_title: "Productivity Tools",
+        bac_up_f2_desc: "Built-in weekly task management and a Pomodoro timer to enhance focus and time management.",
+        bac_up_f3_title: "Interactive Quizzes",
+        bac_up_f3_desc: "Gamified quizzes (e.g., English Grammar & Vocabulary) with instant feedback and logic-based rules to test knowledge.",
+        bac_up_f4_title: "AI Smart Coach",
+        bac_up_f4_desc: "An integrated AI assistant (powered by Google Gemini API) that acts as a personalized mentor, offering daily guidance, answering academic queries, and providing smart suggestions.",
+        bac_up_f5_title: "Secure Cloud Sync",
+        bac_up_f5_desc: "User data is securely managed and synced using Appwrite's Document-Level Security and Cloud Functions.",
+        bac_up_conclusion: "This project showcases my ability to build feature-rich mobile applications, integrate complex AI services, and manage backend architecture (Appwrite) while focusing on modern UI/UX principles (Vibe Coding).",
+        bac_up_github: "View Code"
+    },
+    ar: {
+        // Navbar
+        nav_home: "الرئيسية",
+        nav_projects: "المشاريع",
+        nav_about: "من أنا",
+        nav_skills: "المهارات",
+        nav_experience: "الخبرات",
+        nav_contact: "تواصل معي",
+        nav_back: "العودة للمعرض",
+
+        // Hero Section
+        hero_greeting: "مرحباً، أنا",
+        hero_name: "عبد الرحمن بن مخلوفي",
+        hero_role: "مطور تطبيقات ومهتم بالذكاء الاصطناعي",
+        hero_summary: "أنا مطور تطبيقات (iOS، Android، Web) ولدي مهارة عالية في دمج الذكاء الاصطناعي في مشاريعي. أقوم ببناء حلول قوية وقابلة للتطوير وجميلة باستخدام Flutter و Dart.",
+        hero_btn_work: "شاهد أعمالي",
+        hero_btn_contact: "تواصل معي",
+
+        // Projects Section
+        projects_title: "أبرز <span class='highlight'>المشاريع</span>",
+        projects_subtitle: "بعض من أعمالي الأخيرة",
+        fahrasse_desc: "تطبيق يركز على مساعدة أصحاب المكتبات في بيع كتبهم ومساعدة القراء في العثور على كتبهم المفضلة.",
+        view_details: "عرض التفاصيل",
+        more_projects: "المزيد من المشاريع قريباً",
+        more_projects_desc: "سأقوم بتحديث هذا القسم بالمزيد من أعمالي قريباً.",
+
+        // About Section
+        about_title: "نبذة <span class='highlight'>عني</span>",
+        about_p1: "أنا شغوف بالتكنولوجيا والتعليم وبناء حلول هادفة تصنع الفارق.",
+        about_p2: "مع أساس قوي في كل من العلوم والبرمجة، أسعى دائماً لإنشاء تطبيقات ليست فقط عملية بل توفر تجربة مستخدم استثنائية.",
+        trait_learning: "دائم التعلم",
+        trait_solver: "محلل للمشاكل",
+        trait_team: "روح الفريق",
+        trait_goal: "شغوف بالنجاح",
+
+        // Skills Section
+        skills_title: "<span class='highlight'>مهاراتي</span>",
+        skills_programming: "البرمجة",
+        skills_languages: "اللغات",
+        lang_ar: "العربية (اللغة الأم)",
+        lang_en: "الإنجليزية (بطلاقة)",
+        lang_fr: "الفرنسية (متوسط)",
+        skills_soft: "المهارات الشخصية",
+        soft_comm: "التواصل",
+        soft_team: "العمل الجماعي",
+        soft_prob: "حل المشكلات",
+        soft_lead: "القيادة",
+
+        // Experience & Education Section
+        exp_edu_title: "الخبرة و<span class='highlight'>التعليم</span>",
+        exp_title: "خبرة العمل",
+        exp_role: "مؤسس ومطور تطبيقات",
+        exp_company: "Fostoq Dev",
+        exp_present: "الحاضر",
+        exp_desc1: "بدأت شركتي لتطوير التطبيقات. مشروعي الأول هو تطبيق 'فهرس'، وهو تطبيق يركز على مساعدة أصحاب المكتبات في بيع كتبهم والقراء في العثور عليها.",
+        exp_desc2: "قمت بإنشاء أكثر من 6 تطبيقات في مجالات ومنصات مختلفة.",
+        edu_title: "التعليم",
+        edu_degree1: "طالب سنة ثالثة تخصص فيزياء",
+        edu_school1: "المدرسة العليا للأساتذة",
+        edu_current: "الحالي",
+        edu_desc1: "طالب في السنة الثالثة متخصص في الفيزياء.",
+        edu_degree2: "شهادة البكالوريا",
+        edu_school2: "بمعدل عالي > 16",
+        edu_desc2: "متحصل على ثلاث بكالوريات كلها بمعدل عالي.",
+
+        // Contact Section
+        contact_title: "تواصل <span class='highlight'>معي</span>",
+        contact_company: "بريد الشركة",
+        contact_personal: "البريد الشخصي",
+        contact_phone: "رقم الهاتف",
+        contact_location: "الموقع",
+        contact_country: "الجزائر",
+
+        // Footer
+        footer_rights: "جميع الحقوق محفوظة.",
+
+        // Fahrasse Project Page
+        video_btn: "فيديو شرح التطبيق",
+        fahrasse_p1: "تطبيق \"فهرس\" هو منصة رقمية تربط بين القراء والمكتبات المحلية في الجزائر. يتيح البحث عن الكتب ومعرفة المكتبات القريبة التي تبيعها مع حساب المسافة بالكيلومتر وعرضها على خريطة تفاعلية.",
+        fahrasse_p2: "ويحتوي على ميزة \"سوق الكتب المطلوبة\" التي تتيح لأي مستخدم (حتى كزائر دون تسجيل دخول) طلب كتاب غير متوفر، ويقوم التطبيق بعرض هذه الطلبات لأصحاب المكتبات مرتبة ومفروزة حسب الأقرب إليهم جغرافياً (في نفس البلدية أو الولاية مع شارات مميزة) مع إمكانية الاتصال الهاتفي المباشر بالطالب أو مراسلته عبر الواتساب لتوفير الكتاب له.",
+        fahrasse_p3: "التطبيق مصمم بتقنيات متقدمة لحماية الخصوصية والأداء السريع وتوفير طاقة الهاتف عند التعامل مع آلاف الكتب والمكتبات.",
+        screenshots_title: "صور من <span class='highlight'>التطبيق</span>",
+        screenshots_subtitle: "نظرة من داخل تطبيق فهرس",
+        
+        ss1_title: "خريطة تفاعلية ذكية",
+        ss1_desc: "واجهة حديثة وسلسة تتيح للمستخدم تحديد موقع المكتبات المحيطة به بدقة عالية وحساب المسافة بشكل فوري، مما يحل مشكلة عناء البحث العشوائي ويوفر الوقت والجهد.",
+        ss2_title: "دليل المكتبات الشامل",
+        ss2_desc: "تصميم أنيق ومنظم يعرض المكتبات المحلية المتاحة بدقة، ليربط القارئ بأقرب نقاط البيع بسهولة تامة ويعزز من مبيعات أصحاب المكتبات.",
+        ss3_title: "استعراض الكتب بتجربة عصرية",
+        ss3_desc: "واجهة جذابة لعرض الكتب المتوفرة بتفاصيل دقيقة وصور واضحة، مصممة لتوفير راحة بصرية فائقة وتسهيل عملية استكشاف الكتب واتخاذ قرار الشراء.",
+        ss4_title: "واجهة تفاصيل متقدمة",
+        ss4_desc: "تصميم عملي ومرن يبرز المعلومات الأساسية للكتب بلمسة عصرية، مما يجعل الوصول للتقييمات والملخصات وتفاصيل التوافر أمراً بغاية البساطة.",
+        ss5_title: "قائمة جانبية سريعة وعملية",
+        ss5_desc: "تصميم سلس يوفر وصولاً فورياً لجميع أقسام التطبيق وميزة 'سوق الكتب المطلوبة' بلمسة واحدة، مما يعزز من كفاءة الاستخدام اليومي ويختصر المسافات داخل التطبيق.",
+        ss6_title: "لوحة تحكم شخصية متكاملة",
+        ss6_desc: "مساحة خاصة ومريحة تتيح للمستخدم إدارة طلباته وتفضيلاته بخطوات مبسطة وبخصوصية تامة، مبنية على أعلى معايير جودة تصميم واجهات المستخدم (UI/UX).",
+
+        // Enfa3ni Project
+        enfa3ni_desc: "منصة تعليمية تفاعلية مخصصة لطلاب البكالوريا في الجزائر، تضم دروساً شاملة، أساتذة خبراء، وبوابات دفع محلية آمنة.",
+        enfa3ni_p1: "منصة 'إنفعني' هي منصة تعليمية شاملة مصممة خصيصاً لمساعدة الطلاب الجزائريين على التفوق في امتحانات البكالوريا. توفر المنصة دروس فيديو عالية الجودة، ومواد دراسية، واختبارات تفاعلية.",
+        enfa3ni_p2: "تتميز المنصة بلوحة تحكم آمنة للطلاب لتتبع تقدمهم، ولوحة تحكم متقدمة للمديرين لإدارة المحتوى، ونظام مصادقة سلس مبني باستخدام Supabase لضمان أقصى درجات الأمان والأداء.",
+        enfa3ni_p3: "لضمان سهولة الوصول لجميع الطلاب الجزائريين، تدمج المنصة طرق الدفع المحلية بما في ذلك بريد الجزائر (CCP) وتطبيق بريدي موب (BaridiMob)، مما يسهل عملية الاشتراك.",
+        live_link: "زيارة الموقع",
+        enfa3ni_ss1_title: "الواجهة الرئيسية",
+        enfa3ni_ss1_desc: "واجهة جذابة واحترافية تعرض مميزات المنصة، والمواد المتاحة، ونخبة الأساتذة.",
+        enfa3ni_ss2_title: "لوحة تحكم الطالب",
+        enfa3ni_ss2_desc: "مساحة مخصصة تتيح للطلاب تتبع تقدمهم، الوصول إلى دوراتهم، وإدارة ملفاتهم الشخصية.",
+        enfa3ni_ss3_title: "نظام المصادقة والدخول",
+        enfa3ni_ss3_desc: "عملية تسجيل دخول وإنشاء حساب آمنة وسلسة مدعومة بتقنية Supabase.",
+        enfa3ni_ss4_title: "الأساتذة والمواد",
+        enfa3ni_ss4_desc: "عرض واضح للمواد المتاحة والأساتذة الخبراء لمساعدة الطلاب على اختيار الدورات المناسبة.",
+        enfa3ni_ss5_title: "لوحة تحكم الإدارة",
+        enfa3ni_ss5_desc: "لوحة تحكم شاملة للمديرين لإدارة المستخدمين، والدورات، والتحقق من عمليات الدفع.",
+
+        // Bac_up Project
+        bac_up_desc: "منصة تعليمية متكاملة تهدف إلى تمكين طلاب البكالوريا من تنظيم دراستهم وتحقيق التفوق الأكاديمي.",
+        bac_up_p1: "هو منصة تعليمية متكاملة تهدف إلى تمكين طلاب البكالوريا من تنظيم دراستهم وتحقيق التفوق الأكاديمي. تم بناء التطبيق باستخدام إطار عمل Flutter، مع نظام خلفي قوي ومحمي باستخدام Appwrite، ليقدم تجربة مستخدم تفاعلية، حديثة، ومحفزة.",
+        bac_up_f1_title: "تتبع ذكي للتقدم",
+        bac_up_f1_desc: "نظام مرن يسمح للطلاب بمراقبة تقدمهم في مختلف المواد الدراسية وجمع \"نقاط الأسبوع\" كدليل على نشاطهم.",
+        bac_up_f2_title: "أدوات الإنتاجية",
+        bac_up_f2_desc: "إدارة المهام الأسبوعية ومؤقت \"بومودورو\" مدمج لتعزيز التركيز وإدارة وقت المراجعة بفعالية.",
+        bac_up_f3_title: "كويزات تفاعلية",
+        bac_up_f3_desc: "اختبارات ذكية (مثل كويزات اللغة الإنجليزية) مزودة بقواعد منطقية ومحاولات متعددة لتقييم مستوى الطالب لحظياً.",
+        bac_up_f4_title: "الموجه الذكي (AI Coach)",
+        bac_up_f4_desc: "مساعد شخصي مدمج (مدعوم بـ Google Gemini API) يعمل كمرشد دراسي، يجيب على استفسارات الطلاب، ويقترح أفكاراً، ويوجههم بشكل يومي.",
+        bac_up_f5_title: "مزامنة سحابية آمنة",
+        bac_up_f5_desc: "إدارة آمنة لبيانات المستخدمين باستخدام نظام حماية المستندات (Document-Level Security) والدوال السحابية (Cloud Functions) في Appwrite.",
+        bac_up_conclusion: "يعكس هذا المشروع قدرتي على بناء تطبيقات هواتف ذكية مليئة بالخصائص، دمج خدمات الذكاء الاصطناعي المتقدمة، وإدارة قواعد البيانات السحابية (Appwrite) مع التركيز على تقديم تصميم عصري وتجربة مستخدم ممتازة.",
+        bac_up_github: "عرض الكود"
+    }
+};

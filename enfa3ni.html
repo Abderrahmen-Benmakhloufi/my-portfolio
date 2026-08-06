@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enfa3ni - Project Details | Fostoq Dev</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="project-page">
+    
+    <!-- Navigation -->
+    <nav class="navbar scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Fostoq <span>Dev</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fas fa-arrow-left"></i> <span data-i18n="nav_back">Back to Portfolio</span></a></li>
+                
+                <!-- Language Switcher -->
+                <li class="lang-switcher">
+                    <button id="lang-btn" class="lang-btn">
+                        <i class="fas fa-globe"></i> <span id="lang-text">عربي</span>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Project Hero Section -->
+    <section class="project-hero section-padding" style="margin-top: 80px;">
+        <div class="container">
+            <div class="project-header">
+                <img src="enfa3ni/site-logo.png" alt="Enfa3ni Logo" class="project-logo">
+                <div class="project-title-area">
+                    <h1>Enfa3ni - <span class="highlight" style="font-family: 'Cairo', sans-serif;">إنفعني</span></h1>
+                    <div class="project-tags">
+                        <span dir="ltr">HTML/JS</span>
+                        <span dir="ltr">Supabase</span>
+                        <span dir="ltr">Web</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Intro & Video Section -->
+    <section class="project-media section-padding" style="padding-top: 0;">
+        <div class="container">
+            
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <a href="https://enfa3ni.netlify.app/" target="_blank" class="btn primary-btn" style="font-family: 'Cairo', sans-serif; font-size: 1.1rem; padding: 1rem 2.5rem;">
+                    <i class="fas fa-external-link-alt" style="margin-right: 8px;"></i> <span data-i18n="live_link">Visit Website</span>
+                </a>
+            </div>
+            
+            <div class="project-description" style="font-family: 'Cairo', sans-serif; font-size: 1.2rem; line-height: 2; max-width: 900px; margin: 0 auto; background: var(--surface-color); padding: 3rem; border-radius: 20px; border: 1px solid var(--glass-border);">
+                <p style="margin-bottom: 1.5rem;" data-i18n="enfa3ni_p1">Enfa3ni is a comprehensive educational platform designed specifically to help Algerian students excel in their Baccalaureate exams. It provides high-quality video lessons, study materials, and interactive quizzes.</p>
+                <p style="margin-bottom: 1.5rem;" data-i18n="enfa3ni_p2">The platform features a secure student dashboard for tracking progress, an advanced admin panel for managing content, and a seamless authentication system built with Supabase for maximum security and performance.</p>
+                <p data-i18n="enfa3ni_p3">To ensure accessibility for all Algerian students, the platform integrates local payment methods including CCP (Algerian Postal Service) and BaridiMob, streamlining the subscription process.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Screenshots Section -->
+    <section class="project-screenshots section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="screenshots_title">App <span class="highlight">Screenshots</span></h2>
+            </div>
+            
+            <div class="screenshots-grid">
+                
+                <div class="screenshot-card">
+                    <h4 class="screenshot-title" data-i18n="enfa3ni_ss1_title">Main Landing Page</h4>
+                    <p class="screenshot-desc" data-i18n="enfa3ni_ss1_desc">An attractive and professional homepage that introduces the platform's features, available subjects, and expert teachers.</p>
+                    <div class="img-wrapper">
+                        <img src="enfa3ni/landing_page.png" alt="Main Landing Page">
+                    </div>
+                </div>
+
+                <div class="screenshot-card">
+                    <h4 class="screenshot-title" data-i18n="enfa3ni_ss2_title">Student Dashboard</h4>
+                    <p class="screenshot-desc" data-i18n="enfa3ni_ss2_desc">A personalized space where students can track their progress, access enrolled courses, and manage their profile.</p>
+                    <div class="img-wrapper">
+                        <img src="enfa3ni/dashboard.png" alt="Student Dashboard">
+                    </div>
+                </div>
+
+                <div class="screenshot-card">
+                    <h4 class="screenshot-title" data-i18n="enfa3ni_ss3_title">Authentication System</h4>
+                    <p class="screenshot-desc" data-i18n="enfa3ni_ss3_desc">A secure and seamless login and registration process powered by Supabase.</p>
+                    <div class="img-wrapper">
+                        <img src="enfa3ni/sign_up.png" alt="Authentication System">
+                    </div>
+                </div>
+
+                <div class="screenshot-card">
+                    <h4 class="screenshot-title" data-i18n="enfa3ni_ss4_title">Teachers & Subjects</h4>
+                    <p class="screenshot-desc" data-i18n="enfa3ni_ss4_desc">Clear display of available subjects and expert teachers to help students choose the right courses.</p>
+                    <div class="img-wrapper">
+                        <img src="enfa3ni/teacher_card.png" alt="Teachers & Subjects">
+                    </div>
+                </div>
+
+                <div class="screenshot-card">
+                    <h4 class="screenshot-title" data-i18n="enfa3ni_ss5_title">Admin Control Panel</h4>
+                    <p class="screenshot-desc" data-i18n="enfa3ni_ss5_desc">A comprehensive dashboard for administrators to manage users, courses, and payment verifications.</p>
+                    <div class="img-wrapper">
+                        <img src="enfa3ni/admin.png" alt="Admin Control Panel">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Fostoq <span>Dev</span></div>
+                <div class="footer-social">
+                    <a href="https://github.com/Abderrahmen-Benmakhloufi" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                    <a href="mailto:fostoq.dev@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Fostoq Dev. <span data-i18n="footer_rights">All rights reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Translations & Custom JS -->
+    <script src="js/translations.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

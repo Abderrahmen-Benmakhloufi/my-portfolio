@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fostoq Dev | Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">Fostoq <span>Dev</span></a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active" data-i18n="nav_home">Home</a></li>
+                <li><a href="#projects" data-i18n="nav_projects">Projects</a></li>
+                <li><a href="#about" data-i18n="nav_about">About</a></li>
+                <li><a href="#skills" data-i18n="nav_skills">Skills</a></li>
+                <li><a href="#experience" data-i18n="nav_experience">Experience</a></li>
+                <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+                
+                <!-- Language Switcher -->
+                <li class="lang-switcher">
+                    <button id="lang-btn" class="lang-btn">
+                        <i class="fas fa-globe"></i> <span id="lang-text">عربي</span>
+                    </button>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h3 class="greeting" data-i18n="hero_greeting">Hello, I'm</h3>
+            <h1 class="name"><span data-i18n="hero_name">Abderrahmen Benmakhloufi</span></h1>
+            <h2 class="roles" data-i18n="hero_role">App Developer & AI Enthusiast</h2>
+            <p class="summary" data-i18n="hero_summary">
+                I am an app developer (iOS, Android, Web) and highly skilled in integrating AI into my projects. I build powerful, scalable, and beautiful solutions using Flutter and Dart.
+            </p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn primary-btn" data-i18n="hero_btn_work">View My Work</a>
+                <a href="#contact" class="btn secondary-btn" data-i18n="hero_btn_contact">Contact Me</a>
+            </div>
+            
+            <div class="social-links">
+                <a href="https://github.com/Abderrahmen-Benmakhloufi" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                <a href="mailto:fostoq.dev@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="blob-shape">
+                <!-- A placeholder for an image or an animated 3D element/blob -->
+                <div class="floating-icon icon-1"><i class="fab fa-flutter"></i></div>
+                <div class="floating-icon icon-2"><i class="fab fa-python"></i></div>
+                <div class="floating-icon icon-3"><i class="fas fa-brain"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="projects_title">Featured <span class="highlight">Projects</span></h2>
+                <p data-i18n="projects_subtitle">Some of my recent work</p>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-image" style="height: 200px; overflow: hidden; display: flex; align-items: center; justify-content: center; background: #fff;">
+                        <img src="fahrasse/logo.jpg" alt="Fahrasse Logo" style="width: 100%; height: 100%; object-fit: contain; padding: 20px;">
+                    </div>
+                    <div class="project-info">
+                        <h3>Fahrasse - فهرس</h3>
+                        <p data-i18n="fahrasse_desc">An application focused on helping library owners sell their books and readers find their favorite books.</p>
+                        <div class="project-tags">
+                            <span>Flutter</span>
+                            <span>Dart</span>
+                            <span>Firebase</span>
+                        </div>
+                        <a href="fahrasse.html" class="project-link"><span data-i18n="view_details">View Details</span> <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Project 2: Enfa3ni -->
+                <div class="project-card">
+                    <div class="project-image" style="height: 200px; overflow: hidden; display: flex; align-items: center; justify-content: center; background: #fff;">
+                        <img src="enfa3ni/site-logo.png" alt="Enfa3ni Logo" style="width: 100%; height: 100%; object-fit: contain; padding: 20px;">
+                    </div>
+                    <div class="project-info">
+                        <h3>Enfa3ni - إنفعني</h3>
+                        <p data-i18n="enfa3ni_desc">An interactive e-learning platform dedicated to Algerian Baccalaureate students, featuring comprehensive courses, expert teachers, and secure local payment gateways.</p>
+                        <div class="project-tags">
+                            <span dir="ltr">HTML/JS</span>
+                            <span dir="ltr">Supabase</span>
+                            <span dir="ltr">Web</span>
+                        </div>
+                        <a href="enfa3ni.html" class="project-link"><span data-i18n="view_details">View Details</span> <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 3: Bac_up -->
+                <div class="project-card">
+                    <div class="project-image" style="height: 200px; overflow: hidden; display: flex; align-items: center; justify-content: center; background: #0a0f1c;">
+                        <img src="bac_up/app_icon.png" alt="Bac_up Logo" style="width: 100%; height: 100%; object-fit: contain; padding: 20px;" onerror="this.src='https://via.placeholder.com/200x200?text=BAC+UP'">
+                    </div>
+                    <div class="project-info">
+                        <h3>BAC UP</h3>
+                        <p data-i18n="bac_up_desc">A comprehensive educational companion designed to empower Algerian Baccalaureate students to achieve academic excellence.</p>
+                        <div class="project-tags">
+                            <span dir="ltr">Flutter</span>
+                            <span dir="ltr">Appwrite</span>
+                            <span dir="ltr">Gemini AI</span>
+                        </div>
+                        <a href="bac_up.html" class="project-link"><span data-i18n="view_details">View Details</span> <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="about_title">About <span class="highlight">Me</span></h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p data-i18n="about_p1">I am passionate about technology, education, and building impactful solutions that make a difference.</p>
+                    <p data-i18n="about_p2">With a strong foundation in both science and development, I strive to create applications that are not only functional but also provide an exceptional user experience.</p>
+                    
+                    <div class="traits-grid">
+                        <div class="trait-card">
+                            <i class="fas fa-rocket"></i>
+                            <h4 data-i18n="trait_learning">Always Learning</h4>
+                        </div>
+                        <div class="trait-card">
+                            <i class="fas fa-puzzle-piece"></i>
+                            <h4 data-i18n="trait_solver">Problem Solver</h4>
+                        </div>
+                        <div class="trait-card">
+                            <i class="fas fa-users"></i>
+                            <h4 data-i18n="trait_team">Team Player</h4>
+                        </div>
+                        <div class="trait-card">
+                            <i class="fas fa-bullseye"></i>
+                            <h4 data-i18n="trait_goal">Goal Oriented</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="skills_title">My <span class="highlight">Skills</span></h2>
+            </div>
+            <div class="skills-grid">
+                
+                <!-- Programming Skills -->
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-code"></i>
+                        <h3 data-i18n="skills_programming">Programming</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Flutter & Dart</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 95%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">AI & Prompt Engineering</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Database Architecture</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 80%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Languages & Soft Skills -->
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-language"></i>
+                        <h3 data-i18n="skills_languages">Languages</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tag" data-i18n="lang_ar">Arabic (Native)</span>
+                        <span class="tag" data-i18n="lang_en">English (Fluent)</span>
+                        <span class="tag" data-i18n="lang_fr">French (Intermediate)</span>
+                    </div>
+
+                    <div class="category-header" style="margin-top: 2rem;">
+                        <i class="fas fa-comment-dots"></i>
+                        <h3 data-i18n="skills_soft">Soft Skills</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tag" data-i18n="soft_comm">Communication</span>
+                        <span class="tag" data-i18n="soft_team">Teamwork</span>
+                        <span class="tag" data-i18n="soft_prob">Problem-solving</span>
+                        <span class="tag" data-i18n="soft_lead">Leadership</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section id="experience" class="experience section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="exp_edu_title">Experience & <span class="highlight">Education</span></h2>
+            </div>
+            
+            <div class="timeline-container">
+                <!-- Experience Timeline -->
+                <div class="timeline-column">
+                    <h3 class="column-title"><i class="fas fa-briefcase"></i> <span data-i18n="exp_title">Work Experience</span></h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4 data-i18n="exp_role">Founder & App Developer</h4>
+                                <h5 data-i18n="exp_company">Fostoq Dev</h5>
+                                <span class="timeline-date" data-i18n="exp_present">Present</span>
+                                <p data-i18n="exp_desc1">Started my company for developing apps. My very first project is "Fahrasse - فهرس", an app focused on helping library owners sell their books and readers find their favorite books.</p>
+                                <p data-i18n="exp_desc2">Created more than 6 apps across different domains and platforms.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education Timeline -->
+                <div class="timeline-column">
+                    <h3 class="column-title"><i class="fas fa-graduation-cap"></i> <span data-i18n="edu_title">Education</span></h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4 data-i18n="edu_degree1">طالب سنة ثالثة تخصص فيزياء</h4>
+                                <h5 data-i18n="edu_school1">المدرسة العليا للأساتذة</h5>
+                                <span class="timeline-date" data-i18n="edu_current">Current</span>
+                                <p data-i18n="edu_desc1">Third-year student specializing in Physics.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4 data-i18n="edu_degree2">High School Diploma (Baccalaureate)</h4>
+                                <h5 data-i18n="edu_school2">Honors > 16</h5>
+                                <p data-i18n="edu_desc2">Achieved three Baccalaureate degrees, all with high honors (متحصل على ثلاث بكالوريات كلها بمعدل عالي).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="contact_title">Get In <span class="highlight">Touch</span></h2>
+            </div>
+            
+            <div class="contact-content" style="display: flex; justify-content: center;">
+                <div class="contact-info" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; width: 100%; max-width: 800px;">
+                    <div class="contact-item">
+                        <div class="icon-box">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4 data-i18n="contact_company">Company Email</h4>
+                            <a href="mailto:fostoq.dev@gmail.com" dir="ltr">fostoq.dev@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="icon-box">
+                            <i class="fas fa-envelope-open-text"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4 data-i18n="contact_personal">Personal Email</h4>
+                            <a href="mailto:abdobenmakhloufi@gmail.com" dir="ltr">abdobenmakhloufi@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="icon-box">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4 data-i18n="contact_phone">Phone Number</h4>
+                            <a href="tel:0562314437" dir="ltr">0562 31 44 37</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="icon-box">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4 data-i18n="contact_location">Location</h4>
+                            <p data-i18n="contact_country">Algeria</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Fostoq <span>Dev</span></div>
+                <div class="footer-social">
+                    <a href="https://github.com/Abderrahmen-Benmakhloufi" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                    <a href="mailto:fostoq.dev@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Fostoq Dev. <span data-i18n="footer_rights">All rights reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Translations & Custom JS -->
+    <script src="js/translations.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
